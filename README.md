@@ -3,11 +3,19 @@
 </p>
 
 <p align="center">
-  <img src="./snake-dark.svg" alt="Snake contribution graph" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg" />
+    <img alt="Snake contribution graph" src="./assets/snake-light.svg" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="./productive-time.png" alt="I'm an Evening" width="90%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/productive-time-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/productive-time-light.svg" />
+    <img alt="I'm an Evening" src="./assets/productive-time-light.svg" width="90%" />
+  </picture>
 </p>
 
 <p align="center">
@@ -15,7 +23,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=blank2007/cuktech-ultra-tray,blank2007/droidextend&type=Date&theme=dark" />
       <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=blank2007/cuktech-ultra-tray,blank2007/droidextend&type=Date" />
-      <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=blank2007/cuktech-ultra-tray,blank2007/droidextend&type=Date&theme=dark" width="100%" />
+      <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=blank2007/cuktech-ultra-tray,blank2007/droidextend&type=Date" width="100%" />
     </picture>
   </a>
 </p>

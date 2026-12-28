@@ -18,12 +18,12 @@
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://star-history.com/#Blank2007/cuktech-ultra-tray&Blank2007/DroidExtend&Date">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=blank2007/cuktech-ultra-tray,blank2007/droidextend&type=Date&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=blank2007/cuktech-ultra-tray,blank2007/droidextend&type=Date" />
-      <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=blank2007/cuktech-ultra-tray,blank2007/droidextend&type=Date" width="100%" />
-    </picture>
-  </a>
-</p>
+## Star History
+
+<a href="https://www.star-history.com/?repos=Blank2007%2Fcuktech-ultra-tray%2CBlank2007%2FDroidExtend&type=date&legend=bottom-right">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Blank2007/cuktech-ultra-tray%2CBlank2007/DroidExtend&type=timeline&theme=dark&legend=bottom-right" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Blank2007/cuktech-ultra-tray%2CBlank2007/DroidExtend&type=timeline&legend=bottom-right" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Blank2007/cuktech-ultra-tray%2CBlank2007/DroidExtend&type=timeline&legend=bottom-right" />
+ </picture>
+</a>

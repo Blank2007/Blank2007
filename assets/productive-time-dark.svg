@@ -7,21 +7,21 @@
 <text x="62" y="162.5" dominant-baseline="central" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#f0f6fc">Morning</text>
 <text x="402" y="162.5" dominant-baseline="central" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#f0f6fc">13 commits</text>
 <rect x="430" y="148" width="642" height="29" fill="url(#stripes-dark)"/>
-<rect x="430" y="148" width="19.27" height="29" fill="#f0f6fc"/>
-<text x="1136" y="162.5" dominant-baseline="central" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#f0f6fc">3.00%</text>
+<rect x="430" y="148" width="19.14" height="29" fill="#f0f6fc"/>
+<text x="1136" y="162.5" dominant-baseline="central" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#f0f6fc">2.98%</text>
 <text x="62" y="204.5" dominant-baseline="central" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#f0f6fc">Daytime</text>
 <text x="402" y="204.5" dominant-baseline="central" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#f0f6fc">101 commits</text>
 <rect x="430" y="190" width="642" height="29" fill="url(#stripes-dark)"/>
-<rect x="430" y="190" width="149.75" height="29" fill="#f0f6fc"/>
-<text x="1136" y="204.5" dominant-baseline="central" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#f0f6fc">23.33%</text>
+<rect x="430" y="190" width="148.72" height="29" fill="#f0f6fc"/>
+<text x="1136" y="204.5" dominant-baseline="central" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#f0f6fc">23.17%</text>
 <text x="62" y="247.5" dominant-baseline="central" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#f0f6fc">Evening</text>
-<text x="402" y="247.5" dominant-baseline="central" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#f0f6fc">168 commits</text>
+<text x="402" y="247.5" dominant-baseline="central" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#f0f6fc">171 commits</text>
 <rect x="430" y="233" width="642" height="29" fill="url(#stripes-dark)"/>
-<rect x="430" y="233" width="249.09" height="29" fill="#f0f6fc"/>
-<text x="1136" y="247.5" dominant-baseline="central" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#f0f6fc">38.80%</text>
+<rect x="430" y="233" width="251.79" height="29" fill="#f0f6fc"/>
+<text x="1136" y="247.5" dominant-baseline="central" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#f0f6fc">39.22%</text>
 <text x="62" y="290.5" dominant-baseline="central" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#f0f6fc">Night</text>
 <text x="402" y="290.5" dominant-baseline="central" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#f0f6fc">151 commits</text>
 <rect x="430" y="276" width="642" height="29" fill="url(#stripes-dark)"/>
-<rect x="430" y="276" width="223.88" height="29" fill="#f0f6fc"/>
-<text x="1136" y="290.5" dominant-baseline="central" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#f0f6fc">34.87%</text>
+<rect x="430" y="276" width="222.34" height="29" fill="#f0f6fc"/>
+<text x="1136" y="290.5" dominant-baseline="central" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#f0f6fc">34.63%</text>
 </svg>

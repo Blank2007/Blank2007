@@ -36,6 +36,12 @@ jobs:
           GITHUB_USER: Blank2007
         run: python3 scripts/update_productive_time.py
 
+      - name: Update downloads cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: Blank2007
+        run: python3 scripts/update_downloads.py
+
       - name: Commit and push if assets changed
         run: |
           if [ -n "$(git status --porcelain assets/)" ]; then

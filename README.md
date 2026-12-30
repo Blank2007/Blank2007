@@ -25,3 +25,11 @@
    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Blank2007/cuktech-ultra-tray%2CBlank2007/DroidExtend&type=timeline&legend=bottom-right" />
  </picture>
 </a>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/downloads-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/downloads-light.svg" />
+    <img alt="Downloads" src="./assets/downloads-light.svg" width="90%" />
+  </picture>
+</p>

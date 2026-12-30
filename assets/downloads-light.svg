@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" role="img" aria-label="Downloads 2439">
+<title>Downloads 2439</title>
+<defs><pattern id="stripes-light" patternUnits="userSpaceOnUse" width="9" height="9" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="9" stroke="#afb8c1" stroke-width="1.6" stroke-opacity="0.85"/></pattern></defs>
+<text x="40" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="36" font-weight="700" fill="#1f2328">Downloads</text>
+<rect x="38" y="104" width="1124" height="252" rx="16" fill="#f6f8fa" fill-opacity="0.92" stroke="#d0d7de" stroke-opacity="1" stroke-width="1"/>
+<text x="62" y="162.5" dominant-baseline="central" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#24292f">cuktech-ultra-tray</text>
+<rect x="500" y="148.0" width="500" height="29" fill="url(#stripes-light)"/>
+<rect x="500" y="148.0" width="180.40" height="29" fill="#24292f"/>
+<text x="1136" y="162.5" dominant-baseline="central" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#24292f">880</text>
+<text x="62" y="226.5" dominant-baseline="central" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#24292f">DroidExtend</text>
+<rect x="500" y="212.0" width="500" height="29" fill="url(#stripes-light)"/>
+<rect x="500" y="212.0" width="319.60" height="29" fill="#24292f"/>
+<text x="1136" y="226.5" dominant-baseline="central" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="500" fill="#24292f">1559</text>
+<text x="62" y="290.5" dominant-baseline="central" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="700" fill="#24292f">Total</text>
+<rect x="500" y="276.0" width="500" height="29" fill="url(#stripes-light)"/>
+<rect x="500" y="276.0" width="500.00" height="29" fill="#24292f"/>
+<text x="1136" y="290.5" dominant-baseline="central" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="28" font-weight="700" fill="#24292f">2439</text>
+</svg>
